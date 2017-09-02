@@ -7,6 +7,6 @@
 
 # 說明文件(繁體)
 
-[基本說明](https://github.com/FirefoxBar/HeaderEditor/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+[基本說明](https://github.com/FirefoxBar/HeaderEditor/wiki/%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E(%E7%B9%81%E9%AB%94))
 
 [常用功能](https://github.com/FirefoxBar/HeaderEditor/wiki/%E5%B8%B8%E7%94%A8%E5%8A%9F%E8%83%BD)
