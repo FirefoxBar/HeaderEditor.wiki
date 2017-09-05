@@ -9,7 +9,8 @@ The priority of the custom function is not determined. It may be possible to cus
 When you can use normal rules to complete the case, please try to use the general rules, rather than custom function
 
 Custom function writing does not include the function head and tail, including only the function body. which is:
-```
+
+```javascript
 function(val) { // does not include this line
 // some codes
 } // does not include this line
