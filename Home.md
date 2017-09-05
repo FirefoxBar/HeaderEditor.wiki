@@ -15,7 +15,7 @@
 
 # English
 
-(Basic description)[https://github.com/FirefoxBar/HeaderEditor/wiki/Basic-description]
+[Basic description](https://github.com/FirefoxBar/HeaderEditor/wiki/Basic-description)
 
 
-(Custom function)[https://github.com/FirefoxBar/HeaderEditor/wiki/Custom-function]
+[Custom function](https://github.com/FirefoxBar/HeaderEditor/wiki/Custom-function)
