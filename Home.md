@@ -13,6 +13,8 @@
 
 [常用功能](https://github.com/FirefoxBar/HeaderEditor/wiki/%E5%B8%B8%E7%94%A8%E5%8A%9F%E8%83%BD(%E7%B9%81%E9%AB%94))
 
+[自訂函數](https://github.com/FirefoxBar/HeaderEditor/wiki/%E8%87%AA%E8%A8%82%E5%87%BD%E6%95%B8)
+
 # English
 
 [Basic description](https://github.com/FirefoxBar/HeaderEditor/wiki/Basic-description)
