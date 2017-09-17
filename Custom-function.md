@@ -11,12 +11,12 @@ When you can use normal rules to complete the case, please try to use the genera
 Custom function writing does not include the function head and tail, including only the function body. which is:
 
 ```javascript
-function(val) { // does not include this line
-// some codes
+function(val, detail) { // does not include this line
+// The codes you need to write
 } // does not include this line
 ```
 
-The custom function will only pass in a parameter val, and the return type will be different depending on the type.
+The custom function passes the arguments `val` and `detail`, where `detail` is the new parameter in version 2.3.0, see the description below. The return type varies depending on the rule type.
 
 # Redirect request
 
@@ -46,5 +46,33 @@ for (let a in val) {
 		val[a].value += ' HE/2.0.0';
 		break;
 	}
+}
+```
+
+## New detail in 2.3.0
+
+Since 2.3.0, the custom function adds the parameter `detail` for the more precise control
+
+This parameter is Object and is a read-only parameter. The structure is as follows:
+
+```javascript
+{
+	// request address, if there is a jump, this address is the address after the jump
+	"url": "http://example.com/example_redirected.js",
+	
+	// request methods such as GET, POST
+	"method": "GET",
+	
+	// whether it is an iframe request
+	"isFrame": 0,
+	
+	// resource type, available type See https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/ResourceType
+	"type": "script",
+	
+	// request timestamp initiated
+	"time": 1505613357577.7522,
+	
+	// The URL when the request was initiated, may be empty
+	"originUrl": "http://example.com/example.js"
 }
 ```
