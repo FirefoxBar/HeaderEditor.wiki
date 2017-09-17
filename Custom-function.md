@@ -18,7 +18,7 @@ function(val, detail) { // does not include this line
 
 The custom function passes the arguments `val` and `detail`, where `detail` is the new parameter in version 2.3.0, see the description below. The return type varies depending on the rule type.
 
-# Redirect request
+## Redirect request
 
 Pass the string with the full URL, if the function is not processed to return NULL or the original argument. For example, the following code will add a `_test` to every request:
 
@@ -34,7 +34,7 @@ if (a < 0) {
 }
 ```
 
-# Modify the request headers and response headers
+## Modify the request headers and response headers
 
 The incoming parameter is an array containing all header information in the following format: `[{"name: "header name", "value": "header content"} ... ]`.
 
@@ -49,7 +49,7 @@ for (let a in val) {
 }
 ```
 
-## New detail in 2.3.0
+# New detail in 2.3.0
 
 Since 2.3.0, the custom function adds the parameter `detail` for the more precise control
 
