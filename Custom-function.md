@@ -57,7 +57,7 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 
 ```javascript
 {
-	// request address, if there is a jump, this address is the address after the jump
+	// request address, if there is a jump, this value is the address after the jump
 	"url": "http://example.com/example_redirected.js",
 	
 	// request methods such as GET, POST
@@ -66,7 +66,7 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 	// whether it is an iframe request
 	"isFrame": 0,
 	
-	// resource type, available type See https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/ResourceType
+	// resource type, available type see https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/ResourceType
 	"type": "script",
 	
 	// request timestamp initiated
