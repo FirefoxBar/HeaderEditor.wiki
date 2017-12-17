@@ -76,3 +76,11 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 	"originUrl": "http://example.com/example.js"
 }
 ```
+
+## How to debug a custom function
+
+All custom functions are run in the background page, so to debug custom functions, open the console of the background page
+
+Chrome: Enable developer mode in `chrome://extensions/`, then click the "check view" - "background page" at the bottom of Header Editor
+
+Firefox: Open `about:debugging`, enable add-on debugging, click the "Debug" at the bottom of Header Editor
