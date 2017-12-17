@@ -1,17 +1,53 @@
-# Regular expression
+# What can you do with this extension?
+
+This extension can modify request headers, response headers, redirect requests, or block requests
+
+# Rule
+
+## Match type
+
+Rules will apply to the URL that meets the matching criteria
+
+### All
+
+Correspond to all urls, including the Header Editor itself
+
+### Regular expression
 
 Supports standard JS regular expressions. For example, the regular expression you entered is `str`, then, in fact, the program will use the internal `new RegExp(str)` to initialize the regular expression.
 
 If the match rule is a regular expression, the modification result (currently including redirect to) supports the use placeholder like `$1`
 
-# URL prefix
+### URL prefix
 
 Including `http://` URL prefix
 
-# domain name
+### domain name
 
 The full domain name that contains the subdomain
 
-# URL
+### URL
 
 Including "?" And the full address of all subsequent content
+
+## Exclude
+
+The rule will not take effect on the URL which is match the "exclude".
+
+## Custom function
+
+Through a custom function to realize a more flexible function, the specific use please see [here] (https://github.com/FirefoxBar/HeaderEditor/wiki/Custom-function)
+
+# A common feature example
+
+The following example is not guaranteed to be valid, only as an example to help users familiarize themselves with the rules of the Header Editor
+
+## Redirect requests
+
+For example, the Google public library is redirected to the mirror image of University of Science and Technology of China:
+
+Regular expressions is `^http(s?)://(ajax|fonts)\.googleapis\.com/(.*)`, redirect to `https://$2.proxy.ustclug.org/$3`
+
+## Camouflage UA
+
+Just modify the request header named User-Agent, but the function can only affect the ability of the server to determine UA, which can not be pseudo in local through JS
