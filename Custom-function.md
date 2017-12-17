@@ -49,6 +49,15 @@ for (let a in val) {
 }
 ```
 
+Note: the browser requires that value must be String, i.e.
+
+```javascript
+let value = 123;
+val.push({"name": "test", "value": value}); //Invalid, because value is number
+val.push({"name": "test", "value": value.toString()}); //Valid
+```
+
+
 # New detail in 2.3.0
 
 Since 2.3.0, the custom function adds the parameter `detail` for the more precise control
