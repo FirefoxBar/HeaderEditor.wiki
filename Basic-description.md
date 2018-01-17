@@ -48,6 +48,14 @@ For example, the Google public library is redirected to the mirror image of Univ
 
 Regular expressions is `^http(s?)://(ajax|fonts)\.googleapis\.com/(.*)`, redirect to `https://$2.proxy.ustclug.org/$3`
 
+Redirect all HTTP requests of `sale.jd.com`, `item.jd.com` and `www.jd.com` to the HTTPS:
+
+Regular expressions is `http://(sale|item|www).jd.com`, redirected to `https://$1.jd.com`
+
+Redirect all wikipedia's HTTP requests to HTTPS:
+
+Regular expressions is `^http://([^\/]+\.wikipedia\.org/.+)`, redirected to `https://$1`
+
 ## Camouflage UA
 
 Just modify the request header named User-Agent, but the function can only affect the ability of the server to determine UA, which can not be pseudo in local through JS
