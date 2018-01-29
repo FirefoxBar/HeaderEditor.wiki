@@ -40,7 +40,7 @@ Through a custom function to realize a more flexible function, the specific use 
 
 # Other special features
 
-* When using the "modify request header" or "modify response header", set the header content to `_header_editor_remove_` will remove this header (valid since 3.0.6)
+* When using the "modify request header" or "modify response header", set the header content to `_header_editor_remove_` will remove this header (valid since 3.0.5)
 
 # A common feature example
 
