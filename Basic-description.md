@@ -54,11 +54,11 @@ Regular expressions is `^http(s?)://(ajax|fonts)\.googleapis\.com/(.*)`, redirec
 
 Redirect all HTTP requests of `sale.jd.com`, `item.jd.com` and `www.jd.com` to the HTTPS:
 
-Regular expressions is `http://(sale|item|www).jd.com`, redirected to `https://$1.jd.com`
+Regular expressions is `http://(sale|item|www).jd.com`, redirect to `https://$1.jd.com`
 
 Redirect all wikipedia's HTTP requests to HTTPS:
 
-Regular expressions is `^http://([^\/]+\.wikipedia\.org/.+)`, redirected to `https://$1`
+Regular expressions is `^http://([^\/]+\.wikipedia\.org/.+)`, redirect to `https://$1`
 
 ## Camouflage UA
 
