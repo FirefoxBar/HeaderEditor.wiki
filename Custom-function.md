@@ -90,6 +90,6 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 
 All custom functions are run in the background page, so to debug custom functions, open the console of the background page
 
-Chrome: Enable developer mode in `chrome://extensions/`, then click the "check view" - "background page" at the bottom of Header Editor
+Chrome: Enable developer mode in `chrome://extensions/`, then click the "Inspect views" - "background page" at the bottom of Header Editor
 
 Firefox: Open `about:debugging`, enable add-on debugging, click the "Debug" at the bottom of Header Editor
