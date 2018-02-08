@@ -42,6 +42,10 @@ Through a custom function to realize a more flexible function, the specific use 
 
 * When using the "modify request header" or "modify response header", set the header content to `_header_editor_remove_` will remove this header (valid since 3.0.5)
 
+# Other considerations
+
+* If you want to set a header content to empty, different browsers have different behaviors. Chrome will keep this header but its content will be empty. Firefox will remove this header
+
 # A common feature example
 
 The following example is not guaranteed to be valid, only as an example to help users familiarize themselves with the rules of the Header Editor
