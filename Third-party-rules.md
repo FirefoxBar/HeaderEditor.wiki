@@ -8,6 +8,8 @@ The following rules are maintained by a third party. Header Editor does not guar
 
 * [dupontjoy](https://github.com/dupontjoy/customization/tree/master/Rules/HeaderEditor) 主要为中文站点
 
+* [Amazon > Amazon Smile](https://github.com/FirefoxBar/HeaderEditor/files/2384019/Header.Editor.-.Amazon.Smile.zip) By [vertigo220](https://github.com/vertigo220)
+
 # Submitting rules here
 
 如果您希望您维护的规则出现在此处，请[提交issue](https://github.com/FirefoxBar/HeaderEditor/issues/new)
