@@ -1,3 +1,6 @@
+# FAQ
+
+[FAQ](https://github.com/FirefoxBar/HeaderEditor/wiki/FAQ)
 
 # 说明文档
 
