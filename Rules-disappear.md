@@ -16,6 +16,6 @@ It is known that in some cases, the rules will disappear or not work
 
 Thanks to [Thorin-Oakenpants](https://github.com/Thorin-Oakenpants) and [henshin](https://github.com/henshin)
 
-* Open `about:config`, make sure that dom.indexedDB.enabled is true
+* Open `about:config`, make sure that `dom.indexedDB.enabled` is true
 
 * Open your Firefox profile folder, if there are many files (about a thousand or more) named prefs-xxxx.js files with 0 bytes, closed firefox and deleted them.
