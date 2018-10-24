@@ -2,7 +2,15 @@ It is known that in some cases, the rules will disappear or not work
 
 **Note: Before doing all of the following, please back up your Chrome/Firefox profile folder!**
 
-## Not work in Private Mode of some Firefox versions
+## Not work in Private Mode
+
+Popup panel and management page is not work in Private Mode of Firefox. But the main features are available
+
+### Chrome
+
+* Open `chrome://extensions/?id=eningockdidmgiojffjmkdblpjocbhgh`, enable "Enabled in incognito mode"
+
+### Firefox
 
 * Open about:debugging, find the Internal UUID of Header Editor (e.g. d52e1cf2-22e5-448d-a882-e68f3211fa76).
 * Open Firefox options.
