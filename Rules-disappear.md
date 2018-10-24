@@ -18,4 +18,6 @@ Thanks to [Thorin-Oakenpants](https://github.com/Thorin-Oakenpants) and [henshin
 
 * Open `about:config`, make sure that `dom.indexedDB.enabled` is true
 
+* Try to change `extensions.webextensions.keepUuidOnUninstall` into true, is your problem solved?
+
 * Open your Firefox profile folder, if there are many files (about a thousand or more) named prefs-xxxx.js files with 0 bytes, closed firefox and deleted them.
