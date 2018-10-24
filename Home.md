@@ -1,6 +1,6 @@
 # FAQ
 
-[FAQ](https://github.com/FirefoxBar/HeaderEditor/wiki/FAQ)
+[FAQ](https://github.com/FirefoxBar/HeaderEditor/wiki/FAQ); [Rules disappear](https://github.com/FirefoxBar/HeaderEditor/wiki/Rules-disappear)
 
 # 说明文档
 
