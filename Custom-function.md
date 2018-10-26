@@ -58,7 +58,7 @@ val.push({"name": "test", "value": value.toString()}); //Valid
 ```
 
 
-# New detail in 2.3.0
+# New detail since 2.3.0
 
 Since 2.3.0, the custom function adds the parameter `detail` for the more precise control
 
