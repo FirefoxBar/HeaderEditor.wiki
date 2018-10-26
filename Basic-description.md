@@ -18,6 +18,8 @@ Supports standard JS regular expressions. For example, the regular expression yo
 
 If the match rule is a regular expression, the modification result (currently including redirect to) supports the use placeholder like `$1`
 
+Learn more about regular expression on [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
+
 ### URL prefix
 
 Including `http://` URL prefix
