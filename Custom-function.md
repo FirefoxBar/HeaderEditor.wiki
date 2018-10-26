@@ -26,7 +26,7 @@ Pass the string with the full URL, if the function is not processed to return NU
 if (val.includes('_test.')) {
 	return val;
 }
-let a = val.lastIndexOf('.');
+const a = val.lastIndexOf('.');
 if (a < 0) {
 	return val;
 } else {
@@ -41,7 +41,7 @@ The incoming parameter is an array containing all header information in the foll
 Because JS pass the Object by reference, the custom function does not need any return value, only need to modify the incoming parameters to take effect. For example, this code will add ` HE/2.0.0` to the end of `User-Agent`:
 
 ```javascript
-for (let a in val) {
+for (const a in val) {
 	if (val[a].name.toLowerCase() === 'user-agent') {
 		val[a].value += ' HE/2.0.0';
 		break;
@@ -56,7 +56,6 @@ let value = 123;
 val.push({"name": "test", "value": value}); //Invalid, because value is number
 val.push({"name": "test", "value": value.toString()}); //Valid
 ```
-
 
 # New detail since 2.3.0
 
