@@ -66,6 +66,9 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 
 ```javascript
 {
+	// request id
+	"id": 123456,
+	
 	// request address, if there is a redirect, this value is the address after the redirect
 	"url": "http://example.com/example_redirected.js",
 	
