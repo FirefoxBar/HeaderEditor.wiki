@@ -66,7 +66,7 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 
 ```javascript
 {
-	// request id
+	// request id, since 4.0.3
 	"id": 123456,
 	
 	// request address, if there is a redirect, this value is the address after the redirect
