@@ -34,6 +34,14 @@ if (a < 0) {
 }
 ```
 
+Since 4.0.3, return `_header_editor_cancel_` will cancel this request, for example:
+
+```javascript
+if (val.includes('utm_source')) {
+	return '_header_editor_cancel_';
+}
+```
+
 ## Modify the request headers and response headers
 
 The incoming parameter is an array containing all header information in the following format: `[{"name: "header name", "value": "header content"} ... ]`.
