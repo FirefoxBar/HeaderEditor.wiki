@@ -1,6 +1,6 @@
 Support for cloud backup started with Header Editor 4.0.5.
 
-**Important: To use cloud backup, you should login your Firefox account or Google account in your browser**, and enable synchronize in browser's setting.**
+**Important: To use cloud backup, you should login your Firefox account or Google account in your browser, and enable synchronize in browser's setting.**
 
 Cloud backup is supported through your browser's sync feature, as in Firefox Sync, or Chrome Sync, i.e. It means that HE has no server to storage your backup, your backup is storage at Mozilla's server or Google's server (depends on which browser you used). If your browser does not support cloud backup, this feature will take no effect.
 
