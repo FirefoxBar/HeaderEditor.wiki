@@ -20,7 +20,7 @@ As I know, Chrome has limits on the number of operations per unit of time. It me
 
 * See [chrome.storage API](https://developer.chrome.com/extensions/storage#property-sync) for more technical details.
 
-### Firefox browsers
+### Firefox
 
 * It seems that Firefox Sync is executed regularly, however if you want to force the cloud export you've to launch Firefox Sync manually.
 
