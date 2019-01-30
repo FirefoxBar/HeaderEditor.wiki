@@ -42,11 +42,15 @@ Through a custom function to realize a more flexible function, the specific use 
 
 # Other special features
 
-* When using the "modify request header" or "modify response header", set the header content to `_header_editor_remove_` will remove this header (valid since 3.0.5)
+* When using "Modify request header" or "Modify response header", set the header content to `_header_editor_remove_` will remove this header (valid since 3.0.5)
+
+* When using "Redirect request" with custom function, return `_header_editor_cancel_` will cancel this request  (valid since 4.0.3)
 
 # Other considerations
 
 * If you want to set a header content to empty, different browsers have different behaviors. Chrome will keep this header but its content will be empty. Firefox will remove this header
+
+)
 
 # A common feature example
 
