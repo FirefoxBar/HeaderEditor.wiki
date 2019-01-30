@@ -1,8 +1,8 @@
 # FAQ
 
-[FAQ](https://github.com/FirefoxBar/HeaderEditor/wiki/FAQ) 
+[FAQ/常见问题](https://github.com/FirefoxBar/HeaderEditor/wiki/FAQ) 
 [Rules disappear](https://github.com/FirefoxBar/HeaderEditor/wiki/Rules-disappear) 
-[Cloud backup]https://github.com/FirefoxBar/HeaderEditor/wiki/Cloud-backup 
+[Cloud backup](https://github.com/FirefoxBar/HeaderEditor/wiki/Cloud-backup) 
 
 # 说明文档
 
