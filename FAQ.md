@@ -12,6 +12,10 @@ So, since 4.0.0, Header Editor will reduce "header name" to lowercase. Except fo
 
 Yes, just modify it to `_header_editor_remove_`
 
+### Other questions?
+
+Just [submit a issue](https://github.com/FirefoxBar/HeaderEditor/issues/new/choose)
+
 # 简体中文 
 
 ### 为什么“头名称”变成小写了？
@@ -25,3 +29,7 @@ Yes, just modify it to `_header_editor_remove_`
 ### 我能以简单的方式删除头吗?
 
 可以，只需将其修改为`_header_editor_remove_`
+
+### 还有问题？
+
+请[提交issue](https://github.com/FirefoxBar/HeaderEditor/issues/new/choose)
