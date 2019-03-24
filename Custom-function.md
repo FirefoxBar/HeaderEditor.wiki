@@ -8,13 +8,17 @@ The priority of the custom function is not determined. It may be possible to cus
 
 When you can use normal rules to complete the case, please try to use the general rules, rather than custom function
 
-Custom function writing does not include the function head and tail, including only the function body. which is:
+Custom function writing does **NOT** include the function head and tail, including only the function body. which is:
 
 ```javascript
 function(val, detail) { // does not include this line
 // The codes you need to write
 } // does not include this line
 ```
+
+For example:
+
+![image](https://user-images.githubusercontent.com/5326684/54876966-6bd6c480-4e53-11e9-8e9d-6c950f8b5cd2.png)
 
 The custom function passes the arguments `val` and `detail`, where `detail` is the new parameter in version 2.3.0, see the description below. The return type varies depending on the rule type.
 
@@ -75,24 +79,28 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 {
 	// request id, since 4.0.3
 	"id": 123456,
-	
 	// request address, if there is a redirect, this value is the address after the redirect
 	"url": "http://example.com/example_redirected.js",
-	
 	// request methods such as GET, POST
 	"method": "GET",
-	
 	// whether it is an iframe request
 	"isFrame": 0,
-	
-	// resource type, available type see https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/ResourceType
+	// resource type, available type see 
 	"type": "script",
-	
 	// request timestamp initiated
 	"time": 1505613357577.7522,
-	
 	// The URL when the request was initiated, may be empty
 	"originUrl": "http://example.com/example.js"
+}
+```
+
+Available resource type see [here](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/ResourceType)
+
+You can use this to implement some advanced features, for example, the following code will only redirect images and videos from example.com to example.org:
+
+```javascript
+if (detail.type === "media") {
+	return val.replace("example.com", "example.org");
 }
 ```
 
