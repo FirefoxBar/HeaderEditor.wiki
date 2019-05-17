@@ -89,8 +89,8 @@ This parameter is Object and is a read-only parameter. The structure is as follo
 	"type": "script",
 	// request timestamp initiated
 	"time": 1505613357577.7522,
-	// The URL when the request was initiated, may be empty
-	"originUrl": "http://example.com/example.js"
+	// URL of the resource which triggered the request, may be empty
+	"originUrl": "http://example.com/"
 }
 ```
 
